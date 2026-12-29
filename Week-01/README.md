@@ -65,8 +65,8 @@ Configuration files will be placed here.
 - [x] setup_notes.txt contains the required text exactly.
 - [x] workspace_structure.txt matches the tree output.
 - [x] Screenshot shows the tree command and its output.
-- [ ] Repository is public and correctly named.
+- [x] Repository is public and correctly named.
 - [x] Root README contains my name, course title, description and Week-01 link.
 - [ ] All files and the screenshot are accessible in a private browser window.
-- [ ] No passwords, tokens or sensitive information are included.
-- [ ] Week-01 link submitted through Google Classroom.
+- [x] No passwords, tokens or sensitive information are included.
+- [x] Week-01 link submitted through Google Classroom.
