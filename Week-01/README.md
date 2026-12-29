@@ -67,6 +67,6 @@ Configuration files will be placed here.
 - [x] Screenshot shows the tree command and its output.
 - [x] Repository is public and correctly named.
 - [x] Root README contains my name, course title, description and Week-01 link.
-- [ ] All files and the screenshot are accessible in a private browser window.
+- [x] All files and the screenshot are accessible in a private browser window.
 - [x] No passwords, tokens or sensitive information are included.
 - [x] Week-01 link submitted through Google Classroom.
