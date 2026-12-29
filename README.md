@@ -1,2 +1,4 @@
-# Laith-Abughazaleh-ROS2-AI
-Course.Tasks
+# ROS 2 & AI Training Course 
+
+Laith Mahmoud Abughazaleh
+This repository contains my weekly Tasks for this Course
