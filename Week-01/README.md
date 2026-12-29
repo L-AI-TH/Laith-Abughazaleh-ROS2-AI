@@ -62,7 +62,7 @@ Configuration files will be placed here.
 - [x] Workspace contains src, logs and config.
 - [x] README.md and config/setup_notes.txt exist.
 - [x] README.md contains the four required lines exactly.
-- [ ] setup_notes.txt contains the required text exactly.
+- [x] setup_notes.txt contains the required text exactly.
 - [x] workspace_structure.txt matches the tree output.
 - [x] Screenshot shows the tree command and its output.
 - [ ] Repository is public and correctly named.
